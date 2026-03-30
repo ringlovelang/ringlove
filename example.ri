@@ -1,0 +1,8 @@
+class {Test}
+  func set (ID=(stuff))
+    print{"15", ID(Value)}
+
+  if(stuff.Value == "15") {
+    print{"The value is indeed", FromID=(stuff.Value)}
+  }
+}
