@@ -5,4 +5,15 @@ a customizable programming language (by using the module keyword registration th
 
 and others
 
+```
+class {Test}
+  func set (ID=(stuff))
+    print{"15", ID(Value)}
+
+  if(stuff.Value == "15") {
+    print{"The value is indeed", FromID=(stuff.Value)}
+  }
+}
+```
+
 # Thanks!
